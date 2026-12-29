@@ -2,7 +2,7 @@
 
 > **RimWorld 1.7 · v1.0.0 · 纯 XML · 零前置依赖**
 >
-> “浪费营养，就是浪费自由。”——超级地球民主配餐委员会（同人虚构机构）
+> “浪费营养，就是浪费自由。”——超级地球民主配餐委员会
 
 ![管理式民主配餐法预览](About/Preview.png)
 
@@ -90,5 +90,3 @@
 | [CHANGELOG.md](CHANGELOG.md)、[LICENSE](LICENSE) | 版本记录与 MIT 许可 |
 
 **为了超级地球！为了管理式民主！**
-
-*非官方同人作品，与 Arrowhead Game Studios 及 Ludeon Studios 的官方产品无关；RimWorld 是 Ludeon Studios 的商标，HELLDIVERS 是 Sony Interactive Entertainment 的商标。*
