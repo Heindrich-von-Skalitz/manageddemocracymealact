@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CookMealFine.ingredients.0.filter.customSummary>rohe Nahrung</CookMealFine.ingredients.0.filter.customSummary>
+  <CookMealFineBulk.ingredients.0.filter.customSummary>rohe Nahrung</CookMealFineBulk.ingredients.0.filter.customSummary>
+  <CookMealLavish.ingredients.0.filter.customSummary>rohe Nahrung</CookMealLavish.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk.ingredients.0.filter.customSummary>rohe Nahrung</CookMealLavishBulk.ingredients.0.filter.customSummary>
+  <CookMealFine.description>Koche eine etwas komplexere Mahlzeit aus einer beliebigen erlaubten rohen Zutat. Verbraucht 0,5 Ernährung und liefert 0,9 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealFine.description>
+  <CookMealFine_Veg.description>Koche eine etwas komplexere vegetarische Mahlzeit aus vegetarischen Zutaten. Verbraucht 0,5 Ernährung und liefert 0,9 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealFine_Veg.description>
+  <CookMealFine_Meat.description>Koche eine etwas komplexere Fleischmahlzeit aus fleischlichen Zutaten. Verbraucht 0,5 Ernährung und liefert 0,9 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealFine_Meat.description>
+  <CookMealFineBulk.description>Koche 4 etwas komplexere Mahlzeiten aus einer beliebigen erlaubten rohen Zutat. Verbraucht 2,0 Ernährung und liefert 3,6 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealFineBulk.description>
+  <CookMealFineBulk_Meat.description>Koche 4 etwas komplexere Fleischmahlzeiten aus fleischlichen Zutaten. Verbraucht 2,0 Ernährung und liefert 3,6 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealFineBulk_Meat.description>
+  <CookMealFineBulk_Veg.description>Koche 4 etwas komplexere vegetarische Mahlzeiten aus vegetarischen Zutaten. Verbraucht 2,0 Ernährung und liefert 3,6 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealFineBulk_Veg.description>
+  <CookMealLavish.description>Koche eine sehr komplexe Mahlzeit aus einer beliebigen erlaubten rohen Zutat. Verbraucht 0,5 Ernährung und liefert 0,9 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealLavish.description>
+  <CookMealLavish_Veg.description>Koche eine sehr komplexe vegetarische Mahlzeit aus vegetarischen Zutaten. Verbraucht 0,5 Ernährung und liefert 0,9 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealLavish_Veg.description>
+  <CookMealLavish_Meat.description>Koche eine sehr komplexe Fleischmahlzeit aus fleischlichen Zutaten. Verbraucht 0,5 Ernährung und liefert 0,9 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealLavish_Meat.description>
+  <CookMealLavishBulk.description>Koche 4 sehr komplexe Mahlzeiten aus einer beliebigen erlaubten rohen Zutat. Verbraucht 2,0 Ernährung und liefert 3,6 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealLavishBulk.description>
+  <CookMealLavishBulk_Meat.description>Koche 4 sehr komplexe Fleischmahlzeiten aus fleischlichen Zutaten. Verbraucht 2,0 Ernährung und liefert 3,6 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealLavishBulk_Meat.description>
+  <CookMealLavishBulk_Veg.description>Koche 4 sehr komplexe vegetarische Mahlzeiten aus vegetarischen Zutaten. Verbraucht 2,0 Ernährung und liefert 3,6 Ernährung – ganz ohne absichtliche Verschwendung.</CookMealLavishBulk_Veg.description>
+</LanguageData>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!--
+    Managed Democracy Meal Act - ingredient goals and work.
+
+    Vanilla CookMealBase uses IngredientValueGetter_Nutrition. Its <count> is
+    therefore a nutrition target, not a unit count: 0.5 nutrition of rice,
+    meat, milk, etc. (usually 10 units at 0.05 nutrition each) makes one meal.
+
+    Single-meal recipes omit workAmount and inherit it from the product's
+    WorkToMake stat (see MealAct_MealStats.xml). Bulk recipes carry an explicit
+    workAmount; we set 4 x 600 = 2400 for fine and 4 x 900 = 3600 for lavish.
+    Simple meals and all recipes outside these 12 definitions are untouched.
+
+    The three plain recipes accept any allowed raw food, exactly like a simple
+    meal. Meat-only and vegetarian variants keep their original filters.
+  -->
+
+  <!-- ======================= FINE MEALS: single ======================= -->
+  <!-- Plain: turn the protein slot into FoodRaw, remove the separate plant slot. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFine"]/ingredients/li[1]/filter</xpath>
+    <value><filter><categories><li>FoodRaw</li></categories></filter></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFine"]/ingredients/li[1]/count</xpath>
+    <value><count>0.5</count></value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/RecipeDef[defName="CookMealFine"]/ingredients/li[2]</xpath>
+  </Operation>
+
+  <!-- Vegetarian and meat-only variants keep their original ingredient filters. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFine_Veg"]/ingredients/li[1]/count</xpath>
+    <value><count>0.5</count></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFine_Meat"]/ingredients/li[1]/count</xpath>
+    <value><count>0.5</count></value>
+  </Operation>
+
+  <!-- ======================= FINE MEALS: bulk x4 ======================= -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk"]/ingredients/li[1]/filter</xpath>
+    <value><filter><categories><li>FoodRaw</li></categories></filter></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk"]/ingredients/li[1]/count</xpath>
+    <value><count>2.0</count></value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk"]/ingredients/li[2]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk_Veg"]/ingredients/li[1]/count</xpath>
+    <value><count>2.0</count></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk_Meat"]/ingredients/li[1]/count</xpath>
+    <value><count>2.0</count></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk"]</xpath>
+    <value><workAmount>2400</workAmount></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk_Veg"]</xpath>
+    <value><workAmount>2400</workAmount></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk_Meat"]</xpath>
+    <value><workAmount>2400</workAmount></value>
+  </Operation>
+
+  <!-- ====================== LAVISH MEALS: single ====================== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavish"]/ingredients/li[1]/filter</xpath>
+    <value><filter><categories><li>FoodRaw</li></categories></filter></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavish"]/ingredients/li[1]/count</xpath>
+    <value><count>0.5</count></value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/RecipeDef[defName="CookMealLavish"]/ingredients/li[2]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavish_Veg"]/ingredients/li[1]/count</xpath>
+    <value><count>0.5</count></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavish_Meat"]/ingredients/li[1]/count</xpath>
+    <value><count>0.5</count></value>
+  </Operation>
+
+  <!-- ====================== LAVISH MEALS: bulk x4 ===================== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk"]/ingredients/li[1]/filter</xpath>
+    <value><filter><categories><li>FoodRaw</li></categories></filter></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk"]/ingredients/li[1]/count</xpath>
+    <value><count>2.0</count></value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk"]/ingredients/li[2]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk_Veg"]/ingredients/li[1]/count</xpath>
+    <value><count>2.0</count></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk_Meat"]/ingredients/li[1]/count</xpath>
+    <value><count>2.0</count></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk"]</xpath>
+    <value><workAmount>3600</workAmount></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk_Veg"]</xpath>
+    <value><workAmount>3600</workAmount></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk_Meat"]</xpath>
+    <value><workAmount>3600</workAmount></value>
+  </Operation>
+</Patch>

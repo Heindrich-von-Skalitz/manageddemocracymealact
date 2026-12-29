@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CookMealFine.ingredients.0.filter.customSummary>aliments crus</CookMealFine.ingredients.0.filter.customSummary>
+  <CookMealFineBulk.ingredients.0.filter.customSummary>aliments crus</CookMealFineBulk.ingredients.0.filter.customSummary>
+  <CookMealLavish.ingredients.0.filter.customSummary>aliments crus</CookMealLavish.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk.ingredients.0.filter.customSummary>aliments crus</CookMealLavishBulk.ingredients.0.filter.customSummary>
+  <CookMealFine.description>Cuisine un plat raffiné à partir de n'importe quel ingrédient cru autorisé. Utilise 0,5 de nutrition pour produire 0,9 de nutrition, sans gaspillage délibéré.</CookMealFine.description>
+  <CookMealFine_Veg.description>Cuisine un plat raffiné végétarien à base de végétaux. Utilise 0,5 de nutrition pour produire 0,9 de nutrition, sans gaspillage délibéré.</CookMealFine_Veg.description>
+  <CookMealFine_Meat.description>Cuisine un plat raffiné carnivore à base de viande. Utilise 0,5 de nutrition pour produire 0,9 de nutrition, sans gaspillage délibéré.</CookMealFine_Meat.description>
+  <CookMealFineBulk.description>Cuisine 4 plats raffinés à partir de n'importe quel ingrédient cru autorisé. Utilise 2,0 de nutrition pour produire 3,6 de nutrition, sans gaspillage délibéré.</CookMealFineBulk.description>
+  <CookMealFineBulk_Meat.description>Cuisine 4 plats raffinés carnivores à base de viande. Utilise 2,0 de nutrition pour produire 3,6 de nutrition, sans gaspillage délibéré.</CookMealFineBulk_Meat.description>
+  <CookMealFineBulk_Veg.description>Cuisine 4 plats raffinés végétariens à base de végétaux. Utilise 2,0 de nutrition pour produire 3,6 de nutrition, sans gaspillage délibéré.</CookMealFineBulk_Veg.description>
+  <CookMealLavish.description>Cuisine un plat gastronomique à partir de n'importe quel ingrédient cru autorisé. Utilise 0,5 de nutrition pour produire 0,9 de nutrition, sans gaspillage délibéré.</CookMealLavish.description>
+  <CookMealLavish_Veg.description>Cuisine un plat gastronomique végétarien à base de végétaux. Utilise 0,5 de nutrition pour produire 0,9 de nutrition, sans gaspillage délibéré.</CookMealLavish_Veg.description>
+  <CookMealLavish_Meat.description>Cuisine un plat gastronomique carnivore à base de viande. Utilise 0,5 de nutrition pour produire 0,9 de nutrition, sans gaspillage délibéré.</CookMealLavish_Meat.description>
+  <CookMealLavishBulk.description>Cuisine 4 plats gastronomiques à partir de n'importe quel ingrédient cru autorisé. Utilise 2,0 de nutrition pour produire 3,6 de nutrition, sans gaspillage délibéré.</CookMealLavishBulk.description>
+  <CookMealLavishBulk_Meat.description>Cuisine 4 plats gastronomiques carnivores à base de viande. Utilise 2,0 de nutrition pour produire 3,6 de nutrition, sans gaspillage délibéré.</CookMealLavishBulk_Meat.description>
+  <CookMealLavishBulk_Veg.description>Cuisine 4 plats gastronomiques végétariens à base de végétaux. Utilise 2,0 de nutrition pour produire 3,6 de nutrition, sans gaspillage délibéré.</CookMealLavishBulk_Veg.description>
+</LanguageData>

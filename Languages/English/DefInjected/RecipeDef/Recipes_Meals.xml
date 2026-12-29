@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CookMealFine.ingredients.0.filter.customSummary>raw food</CookMealFine.ingredients.0.filter.customSummary>
+  <CookMealFineBulk.ingredients.0.filter.customSummary>raw food</CookMealFineBulk.ingredients.0.filter.customSummary>
+  <CookMealLavish.ingredients.0.filter.customSummary>raw food</CookMealLavish.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk.ingredients.0.filter.customSummary>raw food</CookMealLavishBulk.ingredients.0.filter.customSummary>
+  <CookMealFine.description>Cook a somewhat complex meal from any allowed raw ingredient. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</CookMealFine.description>
+  <CookMealFine_Veg.description>Cook a somewhat complex vegetarian meal from vegetarian ingredients. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</CookMealFine_Veg.description>
+  <CookMealFine_Meat.description>Cook a somewhat complex meat-only meal from meat ingredients. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</CookMealFine_Meat.description>
+  <CookMealFineBulk.description>Cook 4 somewhat complex meals from any allowed raw ingredient. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</CookMealFineBulk.description>
+  <CookMealFineBulk_Meat.description>Cook 4 somewhat complex meat-only meals from meat ingredients. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</CookMealFineBulk_Meat.description>
+  <CookMealFineBulk_Veg.description>Cook 4 somewhat complex vegetarian meals from vegetarian ingredients. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</CookMealFineBulk_Veg.description>
+  <CookMealLavish.description>Cook a very complex meal from any allowed raw ingredient. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</CookMealLavish.description>
+  <CookMealLavish_Veg.description>Cook a very complex vegetarian meal from vegetarian ingredients. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</CookMealLavish_Veg.description>
+  <CookMealLavish_Meat.description>Cook a very complex meat-only meal from meat ingredients. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</CookMealLavish_Meat.description>
+  <CookMealLavishBulk.description>Cook 4 very complex meals from any allowed raw ingredient. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</CookMealLavishBulk.description>
+  <CookMealLavishBulk_Meat.description>Cook 4 very complex meat-only meals from meat ingredients. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</CookMealLavishBulk_Meat.description>
+  <CookMealLavishBulk_Veg.description>Cook 4 very complex vegetarian meals from vegetarian ingredients. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</CookMealLavishBulk_Veg.description>
+</LanguageData>

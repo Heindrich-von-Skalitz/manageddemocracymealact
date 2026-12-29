@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!--
+    Managed Democracy Meal Act - meal stats.
+    Target only the three vanilla fine meals and three vanilla lavish meals.
+    Simple meals, nutrient paste, pemmican, survival meals and all non-meal food are untouched.
+
+    WorkToMake is the fallback work amount for the single-meal recipes
+    (RecipeDef.WorkAmountForStuff returns the product's WorkToMake when workAmount < 0).
+    Fine: 600 = 2 x simple (300). Lavish: 900 = 3 x simple (300).
+    All six meals now give 0.9 nutrition instead of 1.0 for lavish meals.
+
+    Vanilla stores these stats on the abstract bases MealFineBase / MealLavishBase.
+    We add only the overridden entries to each concrete def. XmlInheritance merges
+    them with the inherited statBases; MarketValue and all other stats are kept.
+  -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="MealFine"]</xpath>
+    <value>
+      <statBases>
+        <Nutrition>0.9</Nutrition>
+        <WorkToMake>600</WorkToMake>
+      </statBases>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="MealFine_Veg"]</xpath>
+    <value>
+      <statBases>
+        <Nutrition>0.9</Nutrition>
+        <WorkToMake>600</WorkToMake>
+      </statBases>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="MealFine_Meat"]</xpath>
+    <value>
+      <statBases>
+        <Nutrition>0.9</Nutrition>
+        <WorkToMake>600</WorkToMake>
+      </statBases>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="MealLavish"]</xpath>
+    <value>
+      <statBases>
+        <Nutrition>0.9</Nutrition>
+        <WorkToMake>900</WorkToMake>
+      </statBases>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="MealLavish_Veg"]</xpath>
+    <value>
+      <statBases>
+        <Nutrition>0.9</Nutrition>
+        <WorkToMake>900</WorkToMake>
+      </statBases>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="MealLavish_Meat"]</xpath>
+    <value>
+      <statBases>
+        <Nutrition>0.9</Nutrition>
+        <WorkToMake>900</WorkToMake>
+      </statBases>
+    </value>
+  </Operation>
+</Patch>

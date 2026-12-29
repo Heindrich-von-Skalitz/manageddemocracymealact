@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>eruth.manageddemocracymealact</packageId>
+  <name>管理式民主配餐法｜Managed Democracy Meal Act</name>
+  <author>ERuth</author>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>【管理式民主配餐法 · 第 1 号营养节约令】
+
+公民，你今天浪费营养了吗？浪费营养，就是浪费自由！超级地球民主配餐委员会郑重宣布：《管理式民主配餐法》正式生效——从今天起，每一粒米、每一滴奶、每一块肉，都必须为自由发挥全部价值！
+
+本法令规定：
+• 精致食物、精致肉食、精致素食：用 0.5 营养值的允许生食，做出 0.9 营养值；制作工作量为简单食物的 2 倍（600 刻）。
+• 奢侈食物、奢侈肉食、奢侈素食：同样用 0.5 营养值的允许生食，做出 0.9 营养值；制作工作量为简单食物的 3 倍（900 刻）。
+• 通用款接受任意允许的生食；肉食款仍只收肉类，素食款仍只收素食食材。批量 ×4 同步调整：用料 2.0，产出 3.6，工作量 2400 / 3600。
+• 简单食物、营养膏、干肉饼、包装生存食品、口味与心情加成、烹饪技能要求均不改变。
+
+少一点浪费，多一点自由。把省下的口粮交给前线的绝地潜兵！为了超级地球！为了管理式民主！
+
+适用 RimWorld 1.7（实测 1.7.5041 rev1065）· 纯 XML · 无 Harmony 或其他前置依赖 · 六语游戏内描述 · v1.0.0 · 非官方同人作品，与 Arrowhead Game Studios 无关。
+
+==========================================
+
+[Managed Democracy Meal Act · Nutrition Efficiency Decree No. 1]
+
+Citizen, did you waste nutrition today? Wasting nutrition is wasting Liberty! The Super Earth Democratic Meal Committee hereby proclaims the Managed Democracy Meal Act in effect. From this day forward, every grain, every drop of milk, every cut of meat must serve Freedom at full value!
+
+By decree:
+• Fine meal, fine meat-only meal, fine vegetarian meal: 0.5 nutrition of allowed raw food makes 0.9 nutrition; work amount is 2x that of a simple meal (600 ticks).
+• Lavish meal, lavish meat-only meal, lavish vegetarian meal: also 0.5 nutrition of allowed raw food for 0.9 nutrition; work amount is 3x that of a simple meal (900 ticks).
+• The plain recipes accept any allowed raw food. Meat-only recipes still accept only meat; vegetarian recipes still accept only vegetarian ingredients. Bulk x4 bills match: 2.0 in, 3.6 out, 2400 / 3600 work.
+• Simple meals, nutrient paste, pemmican, packaged survival meals, taste/mood bonuses and Cooking skill requirements are unchanged.
+
+Less waste, more Liberty. Send the saved rations to the Helldivers on the front! For Super Earth! For Managed Democracy!
+
+For RimWorld 1.7 (tested on 1.7.5041 rev1065) · XML only · no Harmony or other dependency · in-game descriptions in six languages · v1.0.0 · Unofficial fan parody, not affiliated with Arrowhead Game Studios.</description>
+</ModMetaData>

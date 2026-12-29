@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CookMealFine.ingredients.0.filter.customSummary>生食</CookMealFine.ingredients.0.filter.customSummary>
+  <CookMealFineBulk.ingredients.0.filter.customSummary>生食</CookMealFineBulk.ingredients.0.filter.customSummary>
+  <CookMealLavish.ingredients.0.filter.customSummary>生食</CookMealLavish.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk.ingredients.0.filter.customSummary>生食</CookMealLavishBulk.ingredients.0.filter.customSummary>
+  <CookMealFine.description>用任意允許的生食烹調一份有點複雜的食物。消耗 0.5 營養值，做出 0.9 營養值，不再刻意浪費。</CookMealFine.description>
+  <CookMealFine_Veg.description>用素食食材烹調一份有點複雜的食物。消耗 0.5 營養值，做出 0.9 營養值，不再刻意浪費。</CookMealFine_Veg.description>
+  <CookMealFine_Meat.description>用肉類食材烹調一份有點複雜的肉食。消耗 0.5 營養值，做出 0.9 營養值，不再刻意浪費。</CookMealFine_Meat.description>
+  <CookMealFineBulk.description>用任意允許的生食烹調四份有點複雜的食物。消耗 2.0 營養值，做出 3.6 營養值，不再刻意浪費。</CookMealFineBulk.description>
+  <CookMealFineBulk_Meat.description>用肉類食材烹調四份有點複雜的肉食。消耗 2.0 營養值，做出 3.6 營養值，不再刻意浪費。</CookMealFineBulk_Meat.description>
+  <CookMealFineBulk_Veg.description>用素食食材烹調四份有點複雜的食物。消耗 2.0 營養值，做出 3.6 營養值，不再刻意浪費。</CookMealFineBulk_Veg.description>
+  <CookMealLavish.description>用任意允許的生食烹調一份非常複雜的食物。消耗 0.5 營養值，做出 0.9 營養值，不再刻意浪費。</CookMealLavish.description>
+  <CookMealLavish_Veg.description>用素食食材烹調一份非常複雜的食物。消耗 0.5 營養值，做出 0.9 營養值，不再刻意浪費。</CookMealLavish_Veg.description>
+  <CookMealLavish_Meat.description>用肉類食材烹調一份非常複雜的肉食。消耗 0.5 營養值，做出 0.9 營養值，不再刻意浪費。</CookMealLavish_Meat.description>
+  <CookMealLavishBulk.description>用任意允許的生食烹調四份非常複雜的食物。消耗 2.0 營養值，做出 3.6 營養值，不再刻意浪費。</CookMealLavishBulk.description>
+  <CookMealLavishBulk_Meat.description>用肉類食材烹調四份非常複雜的肉食。消耗 2.0 營養值，做出 3.6 營養值，不再刻意浪費。</CookMealLavishBulk_Meat.description>
+  <CookMealLavishBulk_Veg.description>用素食食材烹調四份非常複雜的食物。消耗 2.0 營養值，做出 3.6 營養值，不再刻意浪費。</CookMealLavishBulk_Veg.description>
+</LanguageData>

@@ -1,0 +1,252 @@
+META	version=1.7.5041 rev1065
+META	language=ChineseSimplified (简体中文)
+META	mods=brrainz.harmony,ludeon.rimworld,ludeon.rimworld.royalty,ludeon.rimworld.ideology,ludeon.rimworld.biotech,ludeon.rimworld.anomaly,ludeon.rimworld.odyssey,eruth.manageddemocracymealact,eruth.meallivetest
+PASS	subject mod is loaded	brrainz.harmony,ludeon.rimworld,ludeon.rimworld.royalty,ludeon.rimworld.ideology,ludeon.rimworld.biotech,ludeon.rimworld.anomaly,ludeon.rimworld.odyssey,eruth.manageddemocracymealact,eruth.meallivetest
+PASS	tested on RimWorld 1.7.5041	1.7.5041 rev1065
+PASS	meal exists: MealSimple
+PASS	meal MealSimple has expected values	nutrition=0.9 cached=0.9 work=300 market=15 preferability=MealSimple label=简单食物
+PASS	meal exists: MealFine
+PASS	meal MealFine has expected values	nutrition=0.9 cached=0.9 work=600 market=20 preferability=MealFine label=精致食物
+PASS	meal exists: MealFine_Veg
+PASS	meal MealFine_Veg has expected values	nutrition=0.9 cached=0.9 work=600 market=20 preferability=MealFine label=精致素食
+PASS	meal exists: MealFine_Meat
+PASS	meal MealFine_Meat has expected values	nutrition=0.9 cached=0.9 work=600 market=20 preferability=MealFine label=精致肉食
+PASS	meal exists: MealLavish
+PASS	meal MealLavish has expected values	nutrition=0.9 cached=0.9 work=900 market=40 preferability=MealLavish label=奢侈食物
+PASS	meal exists: MealLavish_Veg
+PASS	meal MealLavish_Veg has expected values	nutrition=0.9 cached=0.9 work=900 market=40 preferability=MealLavish label=奢侈素食
+PASS	meal exists: MealLavish_Meat
+PASS	meal MealLavish_Meat has expected values	nutrition=0.9 cached=0.9 work=900 market=40 preferability=MealLavish label=奢侈肉食
+PASS	control food exists: MealSurvivalPack
+PASS	unrelated food unchanged: MealSurvivalPack	nutrition=0.9 work=450 market=24
+PASS	control food exists: MealNutrientPaste
+PASS	unrelated food unchanged: MealNutrientPaste	nutrition=0.9 work=1 market=10
+PASS	control food exists: Pemmican
+PASS	unrelated food unchanged: Pemmican	nutrition=0.05 work=700 market=1.4
+PASS	taste thoughts are unchanged	simple=<none>, fine=AteFineMeal, lavish=AteLavishMeal
+PASS	animal feeding offsets are unchanged
+PASS	recipe exists: CookMealSimple
+PASS	work amount CookMealSimple	actual=300 expected=300 rawWorkAmountField=-1
+PASS	ingredient nutrition target CookMealSimple	total=0.5 parts=1 expected=0.5 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealSimple	MealSimple x1
+PASS	ingredient diet CookMealSimple [any]	rice=True milk=True egg=True meat=True summary=生食
+PASS	plain filter summary matches simple: CookMealSimple	actual=生食 simple=生食
+PASS	per-meal nutrition efficiency CookMealSimple	in=0.5 out=0.9
+PASS	recipe exists: CookMealSimpleBulk
+PASS	work amount CookMealSimpleBulk	actual=1200 expected=1200 rawWorkAmountField=1200
+PASS	ingredient nutrition target CookMealSimpleBulk	total=2 parts=1 expected=2 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealSimpleBulk	MealSimple x4
+PASS	ingredient diet CookMealSimpleBulk [any]	rice=True milk=True egg=True meat=True summary=生食
+PASS	plain filter summary matches simple: CookMealSimpleBulk	actual=生食 simple=生食
+PASS	per-meal nutrition efficiency CookMealSimpleBulk	in=0.5 out=0.9
+PASS	recipe exists: CookMealFine
+PASS	work amount CookMealFine	actual=600 expected=600 rawWorkAmountField=-1
+PASS	ingredient nutrition target CookMealFine	total=0.5 parts=1 expected=0.5 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealFine	MealFine x1
+PASS	ingredient diet CookMealFine [any]	rice=True milk=True egg=True meat=True summary=生食
+PASS	plain filter summary matches simple: CookMealFine	actual=生食 simple=生食
+PASS	per-meal nutrition efficiency CookMealFine	in=0.5 out=0.9
+PASS	recipe exists: CookMealFine_Veg
+PASS	work amount CookMealFine_Veg	actual=600 expected=600 rawWorkAmountField=-1
+PASS	ingredient nutrition target CookMealFine_Veg	total=0.5 parts=1 expected=0.5 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealFine_Veg	MealFine_Veg x1
+PASS	ingredient diet CookMealFine_Veg [veg]	rice=True milk=True egg=True meat=False summary=素食食材
+PASS	per-meal nutrition efficiency CookMealFine_Veg	in=0.5 out=0.9
+PASS	recipe exists: CookMealFine_Meat
+PASS	work amount CookMealFine_Meat	actual=600 expected=600 rawWorkAmountField=-1
+PASS	ingredient nutrition target CookMealFine_Meat	total=0.5 parts=1 expected=0.5 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealFine_Meat	MealFine_Meat x1
+PASS	ingredient diet CookMealFine_Meat [meat]	rice=False milk=False egg=False meat=True summary=肉类
+PASS	per-meal nutrition efficiency CookMealFine_Meat	in=0.5 out=0.9
+PASS	recipe exists: CookMealLavish
+PASS	work amount CookMealLavish	actual=900 expected=900 rawWorkAmountField=-1
+PASS	ingredient nutrition target CookMealLavish	total=0.5 parts=1 expected=0.5 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealLavish	MealLavish x1
+PASS	ingredient diet CookMealLavish [any]	rice=True milk=True egg=True meat=True summary=生食
+PASS	plain filter summary matches simple: CookMealLavish	actual=生食 simple=生食
+PASS	per-meal nutrition efficiency CookMealLavish	in=0.5 out=0.9
+PASS	recipe exists: CookMealLavish_Veg
+PASS	work amount CookMealLavish_Veg	actual=900 expected=900 rawWorkAmountField=-1
+PASS	ingredient nutrition target CookMealLavish_Veg	total=0.5 parts=1 expected=0.5 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealLavish_Veg	MealLavish_Veg x1
+PASS	ingredient diet CookMealLavish_Veg [veg]	rice=True milk=True egg=True meat=False summary=素食食材
+PASS	per-meal nutrition efficiency CookMealLavish_Veg	in=0.5 out=0.9
+PASS	recipe exists: CookMealLavish_Meat
+PASS	work amount CookMealLavish_Meat	actual=900 expected=900 rawWorkAmountField=-1
+PASS	ingredient nutrition target CookMealLavish_Meat	total=0.5 parts=1 expected=0.5 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealLavish_Meat	MealLavish_Meat x1
+PASS	ingredient diet CookMealLavish_Meat [meat]	rice=False milk=False egg=False meat=True summary=肉类
+PASS	per-meal nutrition efficiency CookMealLavish_Meat	in=0.5 out=0.9
+PASS	recipe exists: CookMealFineBulk
+PASS	work amount CookMealFineBulk	actual=2400 expected=2400 rawWorkAmountField=2400
+PASS	ingredient nutrition target CookMealFineBulk	total=2 parts=1 expected=2 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealFineBulk	MealFine x4
+PASS	ingredient diet CookMealFineBulk [any]	rice=True milk=True egg=True meat=True summary=生食
+PASS	plain filter summary matches simple: CookMealFineBulk	actual=生食 simple=生食
+PASS	per-meal nutrition efficiency CookMealFineBulk	in=0.5 out=0.9
+PASS	recipe exists: CookMealFineBulk_Veg
+PASS	work amount CookMealFineBulk_Veg	actual=2400 expected=2400 rawWorkAmountField=2400
+PASS	ingredient nutrition target CookMealFineBulk_Veg	total=2 parts=1 expected=2 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealFineBulk_Veg	MealFine_Veg x4
+PASS	ingredient diet CookMealFineBulk_Veg [veg]	rice=True milk=True egg=True meat=False summary=素食食材
+PASS	per-meal nutrition efficiency CookMealFineBulk_Veg	in=0.5 out=0.9
+PASS	recipe exists: CookMealFineBulk_Meat
+PASS	work amount CookMealFineBulk_Meat	actual=2400 expected=2400 rawWorkAmountField=2400
+PASS	ingredient nutrition target CookMealFineBulk_Meat	total=2 parts=1 expected=2 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealFineBulk_Meat	MealFine_Meat x4
+PASS	ingredient diet CookMealFineBulk_Meat [meat]	rice=False milk=False egg=False meat=True summary=肉类
+PASS	per-meal nutrition efficiency CookMealFineBulk_Meat	in=0.5 out=0.9
+PASS	recipe exists: CookMealLavishBulk
+PASS	work amount CookMealLavishBulk	actual=3600 expected=3600 rawWorkAmountField=3600
+PASS	ingredient nutrition target CookMealLavishBulk	total=2 parts=1 expected=2 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealLavishBulk	MealLavish x4
+PASS	ingredient diet CookMealLavishBulk [any]	rice=True milk=True egg=True meat=True summary=生食
+PASS	plain filter summary matches simple: CookMealLavishBulk	actual=生食 simple=生食
+PASS	per-meal nutrition efficiency CookMealLavishBulk	in=0.5 out=0.9
+PASS	recipe exists: CookMealLavishBulk_Veg
+PASS	work amount CookMealLavishBulk_Veg	actual=3600 expected=3600 rawWorkAmountField=3600
+PASS	ingredient nutrition target CookMealLavishBulk_Veg	total=2 parts=1 expected=2 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealLavishBulk_Veg	MealLavish_Veg x4
+PASS	ingredient diet CookMealLavishBulk_Veg [veg]	rice=True milk=True egg=True meat=False summary=素食食材
+PASS	per-meal nutrition efficiency CookMealLavishBulk_Veg	in=0.5 out=0.9
+PASS	recipe exists: CookMealLavishBulk_Meat
+PASS	work amount CookMealLavishBulk_Meat	actual=3600 expected=3600 rawWorkAmountField=3600
+PASS	ingredient nutrition target CookMealLavishBulk_Meat	total=2 parts=1 expected=2 getter=IngredientValueGetter_Nutrition
+PASS	product CookMealLavishBulk_Meat	MealLavish_Meat x4
+PASS	ingredient diet CookMealLavishBulk_Meat [meat]	rice=False milk=False egg=False meat=True summary=肉类
+PASS	per-meal nutrition efficiency CookMealLavishBulk_Meat	in=0.5 out=0.9
+PASS	simple recipe uses nutrition-value getter
+PASS	one normal raw unit is 0.05 nutrition	RawRice=0.05
+PASS	0.5 nutrition target equals 10 normal raw units
+PASS	fine WorkToMake is exactly 2x simple
+PASS	lavish WorkToMake is exactly 3x simple
+PASS	no cooking skill gate for CookMealSimple
+PASS	Cooking requirement preserved: CookMealFine = 6	6
+PASS	Cooking requirement preserved: CookMealFine_Veg = 6	6
+PASS	Cooking requirement preserved: CookMealFine_Meat = 6	6
+PASS	Cooking requirement preserved: CookMealLavish = 8	8
+PASS	Cooking requirement preserved: CookMealLavish_Veg = 8	8
+PASS	Cooking requirement preserved: CookMealLavish_Meat = 8	8
+PASS	lavish nutrition 1.0 was replaced by 0.9 on all three
+PASS	old fine 450 and lavish 800 work values are gone	fine=600 lavish=900
+PASS	recipe descriptions no longer claim deliberate waste	ChineseSimplified (简体中文): 用任意允许的生食烹饪一份非常复杂的食物。消耗 0.5 营养值，做出 0.9 营养值，不再刻意浪费。
+PASS	recipe descriptions state the new exchange	ChineseSimplified (简体中文): 用任意允许的生食烹饪一份有点复杂的食物。消耗 0.5 营养值，做出 0.9 营养值，不再刻意浪费。
+PASS	plain fine item description reflects its any-raw recipe	一道用任意允许的生食精心烹饪而成的复杂食物。
+PASS	found a colonist who can cook
+PASS	Cooking work type exists
+PASS	cook has Cooking work type enabled at priority 1
+INFO	cook=Case cooking=20 pos=(109, 0, 109) traits=DrugDesire
+INFO	allColonists=Munoz:cooking=1,traits=Delicate;Case:cooking=20,traits=DrugDesire;Reilly:cooking=3,traits=Brawler
+PASS	found an open, unroofed 9x11 kitchen area	(151, 0, 139)
+PASS	fueled stove spawned	pos=(151, 0, 139) rot=0 interaction=(151, 0, 138)
+PASS	fueled stove has CompRefuelable
+PASS	fueled stove has wood fuel	fuel=50
+PASS	stove is currently usable for bills
+PASS	stockpile zone created next to stove interaction cell	cells=15
+PASS	stockpile cell is registered in ZoneManager
+INFO	stove=(151, 0, 139) interaction=(151, 0, 138) stockpileCells=15
+PASS	recipe available on fueled stove: CookMealSimple
+PASS	recipe available on fueled stove: CookMealFine
+PASS	recipe available on fueled stove: CookMealFine_Veg
+PASS	recipe available on fueled stove: CookMealFine_Meat
+PASS	recipe available on fueled stove: CookMealLavish
+PASS	recipe available on fueled stove: CookMealLavish_Veg
+PASS	recipe available on fueled stove: CookMealLavish_Meat
+PASS	raw stock placed in stockpile: CookMealSimple	RawRice x10 at (151, 0, 137)
+INFO	CASE_START	CookMealSimple	raw=RawRice x10	meal=MealSimple	work=300	rawBaseline=0	mealBaseline=0	targetCount=1	repeatCount=1
+PASS	bill work amount: CookMealSimple	300
+PASS	bill is queued and should run: CookMealSimple
+TRACE	CookMealSimple	tick=30	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=GotoWander	jobTarget=(113, 0, 110)	stovePos=(151, 0, 139)	cookPos=(109, 0, 109)
+TRACE	CookMealSimple	tick=194	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(113, 0, 110)
+TRACE	CookMealSimple	tick=931	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 137)
+TRACE	CookMealSimple	tick=957	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealSimple	tick=1185	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=HaulToCell	jobTarget=Thing_MealSimple36278	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealSimple	tick=1245	rawOnMap=0	rawHeldByCook=0	mealTotal=1	mealOnMap=1	mealHeldByCook=0	job=Wait_Wander	jobTarget=null	stovePos=(151, 0, 139)	cookPos=(149, 0, 135)
+PASS	cook produced exactly one MealSimple via real bill	gained=1 elapsedTicks=1245
+PASS	real bill consumed 10 raw units for CookMealSimple	rawUsed=10 rawLeft=0 (baseline 0)
+PASS	bill iteration completed: CookMealSimple	repeatCount=0
+INFO	CASE_DONE	CookMealSimple	meal=MealSimple	rawConsumed=10	mealGained=1	elapsedTicks=1245	work=300
+PASS	raw stock placed in stockpile: CookMealFine	RawCorn x10 at (151, 0, 137)
+INFO	CASE_START	CookMealFine	raw=RawCorn x10	meal=MealFine	work=600	rawBaseline=0	mealBaseline=0	targetCount=1	repeatCount=1
+PASS	bill work amount: CookMealFine	600
+PASS	bill is queued and should run: CookMealFine
+TRACE	CookMealFine	tick=30	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=Wait_Wander	jobTarget=null	stovePos=(151, 0, 139)	cookPos=(149, 0, 135)
+TRACE	CookMealFine	tick=330	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(149, 0, 135)
+TRACE	CookMealFine	tick=898	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=HaulToCell	jobTarget=Thing_MealFine36287	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealFine	tick=958	rawOnMap=0	rawHeldByCook=0	mealTotal=1	mealOnMap=1	mealHeldByCook=0	job=GotoWander	jobTarget=(113, 0, 122)	stovePos=(151, 0, 139)	cookPos=(149, 0, 136)
+PASS	cook produced exactly one MealFine via real bill	gained=1 elapsedTicks=958
+PASS	real bill consumed 10 raw units for CookMealFine	rawUsed=10 rawLeft=0 (baseline 0)
+PASS	bill iteration completed: CookMealFine	repeatCount=0
+INFO	CASE_DONE	CookMealFine	meal=MealFine	rawConsumed=10	mealGained=1	elapsedTicks=958	work=600
+PASS	raw stock placed in stockpile: CookMealFine_Veg	RawPotatoes x10 at (151, 0, 137)
+INFO	CASE_START	CookMealFine_Veg	raw=RawPotatoes x10	meal=MealFine_Veg	work=600	rawBaseline=0	mealBaseline=0	targetCount=1	repeatCount=1
+PASS	bill work amount: CookMealFine_Veg	600
+PASS	bill is queued and should run: CookMealFine_Veg
+TRACE	CookMealFine_Veg	tick=30	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=GotoWander	jobTarget=(113, 0, 122)	stovePos=(151, 0, 139)	cookPos=(149, 0, 136)
+TRACE	CookMealFine_Veg	tick=1928	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(112, 0, 123)
+TRACE	CookMealFine_Veg	tick=2618	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 137)
+TRACE	CookMealFine_Veg	tick=2648	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealFine_Veg	tick=3109	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=HaulToCell	jobTarget=Thing_MealFine_Veg36302	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealFine_Veg	tick=3153	rawOnMap=0	rawHeldByCook=0	mealTotal=1	mealOnMap=1	mealHeldByCook=0	job=Wait_Wander	jobTarget=null	stovePos=(151, 0, 139)	cookPos=(149, 0, 137)
+PASS	cook produced exactly one MealFine_Veg via real bill	gained=1 elapsedTicks=3153
+PASS	real bill consumed 10 raw units for CookMealFine_Veg	rawUsed=10 rawLeft=0 (baseline 0)
+PASS	bill iteration completed: CookMealFine_Veg	repeatCount=0
+INFO	CASE_DONE	CookMealFine_Veg	meal=MealFine_Veg	rawConsumed=10	mealGained=1	elapsedTicks=3153	work=600
+PASS	raw stock placed in stockpile: CookMealFine_Meat	Meat_Bear_Grizzly x10 at (151, 0, 137)
+INFO	CASE_START	CookMealFine_Meat	raw=Meat_Bear_Grizzly x10	meal=MealFine_Meat	work=600	rawBaseline=0	mealBaseline=0	targetCount=1	repeatCount=1
+PASS	bill work amount: CookMealFine_Meat	600
+PASS	bill is queued and should run: CookMealFine_Meat
+TRACE	CookMealFine_Meat	tick=21	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=Wait_Wander	jobTarget=null	stovePos=(151, 0, 139)	cookPos=(149, 0, 137)
+TRACE	CookMealFine_Meat	tick=242	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(149, 0, 137)
+TRACE	CookMealFine_Meat	tick=283	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 137)
+TRACE	CookMealFine_Meat	tick=303	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealFine_Meat	tick=762	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=HaulToCell	jobTarget=Thing_MealFine_Meat36311	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealFine_Meat	tick=836	rawOnMap=0	rawHeldByCook=0	mealTotal=1	mealOnMap=1	mealHeldByCook=0	job=GotoWander	jobTarget=(153, 0, 133)	stovePos=(151, 0, 139)	cookPos=(150, 0, 135)
+PASS	cook produced exactly one MealFine_Meat via real bill	gained=1 elapsedTicks=836
+PASS	real bill consumed 10 raw units for CookMealFine_Meat	rawUsed=10 rawLeft=0 (baseline 0)
+PASS	bill iteration completed: CookMealFine_Meat	repeatCount=0
+INFO	CASE_DONE	CookMealFine_Meat	meal=MealFine_Meat	rawConsumed=10	mealGained=1	elapsedTicks=836	work=600
+PASS	raw stock placed in stockpile: CookMealLavish	RawCorn x10 at (151, 0, 137)
+INFO	CASE_START	CookMealLavish	raw=RawCorn x10	meal=MealLavish	work=900	rawBaseline=0	mealBaseline=0	targetCount=1	repeatCount=1
+PASS	bill work amount: CookMealLavish	900
+PASS	bill is queued and should run: CookMealLavish
+TRACE	CookMealLavish	tick=14	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=GotoWander	jobTarget=(153, 0, 133)	stovePos=(151, 0, 139)	cookPos=(150, 0, 135)
+TRACE	CookMealLavish	tick=149	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=Wait_MaintainPosture	jobTarget=null	stovePos=(151, 0, 139)	cookPos=(153, 0, 133)
+TRACE	CookMealLavish	tick=162	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(153, 0, 133)
+TRACE	CookMealLavish	tick=253	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 137)
+TRACE	CookMealLavish	tick=270	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealLavish	tick=974	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=HaulToCell	jobTarget=Thing_MealLavish36317	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealLavish	tick=1019	rawOnMap=0	rawHeldByCook=0	mealTotal=1	mealOnMap=1	mealHeldByCook=0	job=Wait_Wander	jobTarget=null	stovePos=(151, 0, 139)	cookPos=(150, 0, 136)
+PASS	cook produced exactly one MealLavish via real bill	gained=1 elapsedTicks=1019
+PASS	real bill consumed 10 raw units for CookMealLavish	rawUsed=10 rawLeft=0 (baseline 0)
+PASS	bill iteration completed: CookMealLavish	repeatCount=0
+INFO	CASE_DONE	CookMealLavish	meal=MealLavish	rawConsumed=10	mealGained=1	elapsedTicks=1019	work=900
+PASS	raw stock placed in stockpile: CookMealLavish_Veg	Milk x10 at (151, 0, 137)
+INFO	CASE_START	CookMealLavish_Veg	raw=Milk x10	meal=MealLavish_Veg	work=900	rawBaseline=0	mealBaseline=0	targetCount=1	repeatCount=1
+PASS	bill work amount: CookMealLavish_Veg	900
+PASS	bill is queued and should run: CookMealLavish_Veg
+TRACE	CookMealLavish_Veg	tick=30	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=Wait_Wander	jobTarget=null	stovePos=(151, 0, 139)	cookPos=(150, 0, 136)
+TRACE	CookMealLavish_Veg	tick=186	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(150, 0, 136)
+TRACE	CookMealLavish_Veg	tick=215	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 137)
+TRACE	CookMealLavish_Veg	tick=230	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealLavish_Veg	tick=935	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=HaulToCell	jobTarget=Thing_MealLavish_Veg36326	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealLavish_Veg	tick=968	rawOnMap=0	rawHeldByCook=0	mealTotal=1	mealOnMap=1	mealHeldByCook=0	job=GotoWander	jobTarget=(149, 0, 141)	stovePos=(151, 0, 139)	cookPos=(150, 0, 137)
+PASS	cook produced exactly one MealLavish_Veg via real bill	gained=1 elapsedTicks=968
+PASS	real bill consumed 10 raw units for CookMealLavish_Veg	rawUsed=10 rawLeft=0 (baseline 0)
+PASS	bill iteration completed: CookMealLavish_Veg	repeatCount=0
+INFO	CASE_DONE	CookMealLavish_Veg	meal=MealLavish_Veg	rawConsumed=10	mealGained=1	elapsedTicks=968	work=900
+PASS	raw stock placed in stockpile: CookMealLavish_Meat	Meat_Deer x10 at (151, 0, 137)
+INFO	CASE_START	CookMealLavish_Meat	raw=Meat_Deer x10	meal=MealLavish_Meat	work=900	rawBaseline=0	mealBaseline=0	targetCount=1	repeatCount=1
+PASS	bill work amount: CookMealLavish_Meat	900
+PASS	bill is queued and should run: CookMealLavish_Meat
+TRACE	CookMealLavish_Meat	tick=30	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=GotoWander	jobTarget=(149, 0, 141)	stovePos=(151, 0, 139)	cookPos=(150, 0, 137)
+TRACE	CookMealLavish_Meat	tick=206	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(149, 0, 141)
+TRACE	CookMealLavish_Meat	tick=296	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 137)
+TRACE	CookMealLavish_Meat	tick=326	rawOnMap=10	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=DoBill	jobTarget=Thing_FueledStove36230	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealLavish_Meat	tick=1013	rawOnMap=0	rawHeldByCook=0	mealTotal=0	mealOnMap=0	mealHeldByCook=0	job=HaulToCell	jobTarget=Thing_MealLavish_Meat36336	stovePos=(151, 0, 139)	cookPos=(151, 0, 138)
+TRACE	CookMealLavish_Meat	tick=1073	rawOnMap=0	rawHeldByCook=0	mealTotal=1	mealOnMap=1	mealHeldByCook=0	job=Wait_MaintainPosture	jobTarget=null	stovePos=(151, 0, 139)	cookPos=(151, 0, 135)
+PASS	cook produced exactly one MealLavish_Meat via real bill	gained=1 elapsedTicks=1073
+PASS	real bill consumed 10 raw units for CookMealLavish_Meat	rawUsed=10 rawLeft=0 (baseline 0)
+PASS	bill iteration completed: CookMealLavish_Meat	repeatCount=0
+INFO	CASE_DONE	CookMealLavish_Meat	meal=MealLavish_Meat	rawConsumed=10	mealGained=1	elapsedTicks=1073	work=900
+SUMMARY	pass=190	fail=0

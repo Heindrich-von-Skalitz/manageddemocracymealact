@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CookMealFine.ingredients.0.filter.customSummary>продукты</CookMealFine.ingredients.0.filter.customSummary>
+  <CookMealFineBulk.ingredients.0.filter.customSummary>продукты</CookMealFineBulk.ingredients.0.filter.customSummary>
+  <CookMealLavish.ingredients.0.filter.customSummary>продукты</CookMealLavish.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk.ingredients.0.filter.customSummary>продукты</CookMealLavishBulk.ingredients.0.filter.customSummary>
+  <CookMealFine.description>Приготовить вкусное блюдо из любой разрешённой сырой еды. Расходует 0,5 питательности, а даёт 0,9 питательности — без намеренных отходов.</CookMealFine.description>
+  <CookMealFine_Veg.description>Приготовить вкусное вегетарианское блюдо из растительных ингредиентов. Расходует 0,5 питательности, а даёт 0,9 питательности — без намеренных отходов.</CookMealFine_Veg.description>
+  <CookMealFine_Meat.description>Приготовить вкусное мясное блюдо из мясных ингредиентов. Расходует 0,5 питательности, а даёт 0,9 питательности — без намеренных отходов.</CookMealFine_Meat.description>
+  <CookMealFineBulk.description>Приготовить 4 вкусных блюда из любой разрешённой сырой еды. Расходует 2,0 питательности, а даёт 3,6 питательности — без намеренных отходов.</CookMealFineBulk.description>
+  <CookMealFineBulk_Meat.description>Приготовить 4 вкусных мясных блюда из мясных ингредиентов. Расходует 2,0 питательности, а даёт 3,6 питательности — без намеренных отходов.</CookMealFineBulk_Meat.description>
+  <CookMealFineBulk_Veg.description>Приготовить 4 вкусных вегетарианских блюда из растительных ингредиентов. Расходует 2,0 питательности, а даёт 3,6 питательности — без намеренных отходов.</CookMealFineBulk_Veg.description>
+  <CookMealLavish.description>Приготовить шикарное блюдо из любой разрешённой сырой еды. Расходует 0,5 питательности, а даёт 0,9 питательности — без намеренных отходов.</CookMealLavish.description>
+  <CookMealLavish_Veg.description>Приготовить шикарное вегетарианское блюдо из растительных ингредиентов. Расходует 0,5 питательности, а даёт 0,9 питательности — без намеренных отходов.</CookMealLavish_Veg.description>
+  <CookMealLavish_Meat.description>Приготовить шикарное мясное блюдо из мясных ингредиентов. Расходует 0,5 питательности, а даёт 0,9 питательности — без намеренных отходов.</CookMealLavish_Meat.description>
+  <CookMealLavishBulk.description>Приготовить 4 шикарных блюда из любой разрешённой сырой еды. Расходует 2,0 питательности, а даёт 3,6 питательности — без намеренных отходов.</CookMealLavishBulk.description>
+  <CookMealLavishBulk_Meat.description>Приготовить 4 шикарных мясных блюда из мясных ингредиентов. Расходует 2,0 питательности, а даёт 3,6 питательности — без намеренных отходов.</CookMealLavishBulk_Meat.description>
+  <CookMealLavishBulk_Veg.description>Приготовить 4 шикарных вегетарианских блюда из растительных ингредиентов. Расходует 2,0 питательности, а даёт 3,6 питательности — без намеренных отходов.</CookMealLavishBulk_Veg.description>
+</LanguageData>

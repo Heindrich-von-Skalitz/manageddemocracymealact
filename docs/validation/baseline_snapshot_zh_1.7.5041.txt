@@ -1,0 +1,25 @@
+META	version=1.7.5041 rev1065
+META	language=ChineseSimplified (简体中文)
+META	mods=brrainz.harmony,ludeon.rimworld,ludeon.rimworld.royalty,ludeon.rimworld.ideology,ludeon.rimworld.biotech,ludeon.rimworld.anomaly,ludeon.rimworld.odyssey,eruth.meallivetest
+META	mapSize=250x250
+MEAL	MealSimple	nutrition=0.9	work=300	market=15	cachedNutrition=0.9	label=简单食物	desc=用任意食材快速烹饪而成的简单食物。
+MEAL	MealFine	nutrition=0.9	work=450	market=20	cachedNutrition=0.9	label=精致食物	desc=一道由多种食材搭配精心烹饪而成的复杂食物。
+MEAL	MealFine_Veg	nutrition=0.9	work=450	market=20	cachedNutrition=0.9	label=精致素食	desc=一道由素食食材精心烹饪而成的复杂食物。
+MEAL	MealFine_Meat	nutrition=0.9	work=450	market=20	cachedNutrition=0.9	label=精致肉食	desc=一道由肉类食材精心烹饪而成的复杂食物。
+MEAL	MealLavish	nutrition=1	work=800	market=40	cachedNutrition=1	label=奢侈食物	desc=厨艺界的大师级作品，这份食物同时滋养了身体、思想和灵魂。
+MEAL	MealLavish_Veg	nutrition=1	work=800	market=40	cachedNutrition=1	label=奢侈素食	desc=厨艺界的大师级作品，这份食物同时滋养了身体、思想和灵魂。
+MEAL	MealLavish_Meat	nutrition=1	work=800	market=40	cachedNutrition=1	label=奢侈肉食	desc=厨艺界的大师级作品，这份食物同时滋养了身体、思想和灵魂。
+RECIPE	CookMealSimple	workTotal=300	workAmountField=-1	ingredientsTotal=0.5	parts=count=0.5;filter=生食	getter=IngredientValueGetter_Nutrition	desc=用任意食材烹饪一份简单的食物。
+RECIPE	CookMealFine	workTotal=450	workAmountField=-1	ingredientsTotal=0.5	parts=count=0.25;filter=蛋白质|count=0.25;filter=素食	getter=IngredientValueGetter_Nutrition	desc=用肉类和素食食材搭配烹饪一份有点复杂的食物。
+RECIPE	CookMealFine_Veg	workTotal=450	workAmountField=-1	ingredientsTotal=0.75	parts=count=0.75;filter=素食食材	getter=IngredientValueGetter_Nutrition	desc=用素食食材烹饪一份有点复杂的食物。
+RECIPE	CookMealFine_Meat	workTotal=450	workAmountField=-1	ingredientsTotal=0.75	parts=count=0.75;filter=肉类	getter=IngredientValueGetter_Nutrition	desc=用肉类食材烹饪一份有点复杂的食物。
+RECIPE	CookMealLavish	workTotal=800	workAmountField=-1	ingredientsTotal=1	parts=count=0.5;filter=蛋白质|count=0.5;filter=素食	getter=IngredientValueGetter_Nutrition	desc=用肉类和素食食材搭配烹饪一份非常复杂的食物。为了创造绝佳的进餐体验，有许多食材会被浪费掉。
+RECIPE	CookMealLavish_Veg	workTotal=800	workAmountField=-1	ingredientsTotal=1.25	parts=count=1.25;filter=素食食材	getter=IngredientValueGetter_Nutrition	desc=用素食食材烹饪一份非常复杂的食物。为了创造绝佳的进餐体验，有许多食材会被浪费掉。要想仅用素食烹饪出不同的口味，会使食材的利用率降低。
+RECIPE	CookMealLavish_Meat	workTotal=800	workAmountField=-1	ingredientsTotal=1.25	parts=count=1.25;filter=肉类	getter=IngredientValueGetter_Nutrition	desc=用肉类食材烹饪一份非常复杂的食物。为了创造绝佳的进餐体验，有许多食材会被浪费掉。要想仅用肉食来烹饪出不同的口味，会使食材的利用率降低。
+RECIPE	CookMealSimpleBulk	workTotal=1200	workAmountField=1200	ingredientsTotal=2	parts=count=2;filter=生食	getter=IngredientValueGetter_Nutrition	desc=用任意食材烹饪四份简单的食物。
+RECIPE	CookMealFineBulk	workTotal=1800	workAmountField=1800	ingredientsTotal=2	parts=count=1;filter=蛋白质|count=1;filter=素食	getter=IngredientValueGetter_Nutrition	desc=用肉类和素食食材搭配烹饪四份有点复杂的食物。为了创造良好的进餐体验，有部分食材会被浪费掉。
+RECIPE	CookMealFineBulk_Meat	workTotal=1800	workAmountField=1800	ingredientsTotal=3	parts=count=3;filter=肉类	getter=IngredientValueGetter_Nutrition	desc=用肉类食材烹饪四份有点复杂的食物。为了创造良好的进餐体验，有部分食材会被浪费掉。要想仅用肉食来烹饪出不同的口味，会使食材的利用率降低。
+RECIPE	CookMealFineBulk_Veg	workTotal=1800	workAmountField=1800	ingredientsTotal=3	parts=count=3;filter=素食食材	getter=IngredientValueGetter_Nutrition	desc=用素食食材烹饪四份有点复杂的食物。为了创造良好的进餐体验，有部分食材会被浪费掉。要想仅用素食烹饪出不同的口味，会使食材的利用率降低。
+RECIPE	CookMealLavishBulk	workTotal=3200	workAmountField=3200	ingredientsTotal=4	parts=count=2;filter=蛋白质|count=2;filter=素食	getter=IngredientValueGetter_Nutrition	desc=用肉类和素食食材搭配烹饪四份非常复杂的食物。为了创造绝佳的进餐体验，有许多食材会被浪费掉。
+RECIPE	CookMealLavishBulk_Meat	workTotal=3200	workAmountField=3200	ingredientsTotal=5	parts=count=5;filter=肉类	getter=IngredientValueGetter_Nutrition	desc=用肉类食材烹饪四份非常复杂的食物。为了创造绝佳的进餐体验，有许多食材会被浪费掉。要想仅用肉食来烹饪出不同的口味，会使食材的利用率降低。
+RECIPE	CookMealLavishBulk_Veg	workTotal=3200	workAmountField=3200	ingredientsTotal=5	parts=count=5;filter=素食食材	getter=IngredientValueGetter_Nutrition	desc=用素食食材烹饪出四份非常复杂的食物。为了创造绝佳的进餐体验，有许多食材会被浪费掉。要想仅用素食来烹饪出不同的口味，会使食材的利用率降低。

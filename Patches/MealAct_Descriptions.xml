@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!--
+    Remove the vanilla claims that fine/lavish cooking deliberately wastes food,
+    and update the plain fine meal text now that it accepts any allowed raw food.
+    Canonical English text lives here; the five other project languages override
+    the matching fields under Languages/.
+  -->
+
+  <!-- Fine family -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFine"]/description</xpath>
+    <value><description>Cook a somewhat complex meal from any allowed raw ingredient. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFine_Veg"]/description</xpath>
+    <value><description>Cook a somewhat complex vegetarian meal from vegetarian ingredients. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFine_Meat"]/description</xpath>
+    <value><description>Cook a somewhat complex meat-only meal from meat ingredients. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk"]/description</xpath>
+    <value><description>Cook 4 somewhat complex meals from any allowed raw ingredient. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk_Meat"]/description</xpath>
+    <value><description>Cook 4 somewhat complex meat-only meals from meat ingredients. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealFineBulk_Veg"]/description</xpath>
+    <value><description>Cook 4 somewhat complex vegetarian meals from vegetarian ingredients. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+
+  <!-- Lavish family -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavish"]/description</xpath>
+    <value><description>Cook a very complex meal from any allowed raw ingredient. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavish_Veg"]/description</xpath>
+    <value><description>Cook a very complex vegetarian meal from vegetarian ingredients. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavish_Meat"]/description</xpath>
+    <value><description>Cook a very complex meat-only meal from meat ingredients. Uses 0.5 nutrition to make 0.9 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk"]/description</xpath>
+    <value><description>Cook 4 very complex meals from any allowed raw ingredient. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk_Meat"]/description</xpath>
+    <value><description>Cook 4 very complex meat-only meals from meat ingredients. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="CookMealLavishBulk_Veg"]/description</xpath>
+    <value><description>Cook 4 very complex vegetarian meals from vegetarian ingredients. Uses 2.0 nutrition to make 3.6 nutrition, with no deliberate waste.</description></value>
+  </Operation>
+
+  <!-- The plain fine meal no longer requires a mixture of meat and plants. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="MealFine"]/description</xpath>
+    <value><description>A complex dish assembled with care from any allowed raw ingredient.</description></value>
+  </Operation>
+</Patch>

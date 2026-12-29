@@ -1,0 +1,1 @@
+index=5	count=7	def=MealLavish	thingID=36317	stack=1	pos=(150, 0, 136)	tick=9282
